@@ -36,3 +36,4 @@ hero:
 #     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
 ---
 
+![ai prompts](https://i.pinimg.com/736x/ef/46/84/ef4684bfd12f143727dbdc8c15f0a6ed.jpg)
