@@ -46,7 +46,7 @@ export const SIDEBAR_DEFAULT = [
 			{ text: "References", link: "/dev/refs" },
 			{ text: "Schedule", link: "/dev/schedule" },
 			{ text: "ALP", link: "/dev/alp" },
-			{ text: "Dev Ideas", link: "/dev/dev-ideas" },
+			{ text: "Dev Ideas", link: "/dev/ideas" },
 			{ text: "Career", link: "/dev/career" },
 			{ text: "HR Rounds", link: "/dev/hr-rounds" },
 			{ text: "To Do", link: "/dev/todo" },

@@ -1,5 +1,22 @@
 # Content Creator Ref
 
+- Identify Niche
+- Style you want
+- Top channels to copy
+- Audio : AI or Human
+  - Human voice = Practice vocalising
+- Initial Copy Process
+  - Find a video you like
+  - Add your perspective and points
+  - Create this ideo
+  - Post with hashtags
+- Tools
+  - diagram and workflow
+  - final edit
+  - store final video
+  - horizontal vs vertical YT : prefer horizontal and make horizontal by clippings
+  - Duration short vs long : start with shorter lenght
+
 ## Poses
 
 ### Hers
